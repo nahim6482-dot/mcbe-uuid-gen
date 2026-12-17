@@ -2,8 +2,8 @@ name: Build Android APK
 
 # Change these settings if you want to customize the generated app.
 env:
-  APP_NAME: "Bedrock UUID Generator"
-  APP_ID: "com.nahim.bedrockuuid"
+  APP_NAME: "Mcbe UUID Generator"
+  APP_ID: "com.tbn.bedrockuuid"
   ICON_SCALE: "1.0"
 
 on:
